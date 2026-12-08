@@ -12,10 +12,10 @@ import pyautogui
 
 # 先用 capture_coordinates.py 量好，再填入自己的螢幕座標。
 # 左上、右上都是盤面「內側」邊界；格子高度依照盤面寬度推算。
-BOARD_TOP_LEFT = (313,205)# 例如 (246, 233)
-BOARD_TOP_RIGHT = (643, 205)# 例如 (556, 233)
+BOARD_TOP_LEFT = (325,216)# 例如 (246, 233)
+BOARD_TOP_RIGHT = (623, 205)# 例如 (556, 233)
 # 框住 NEXT 最上面的一塊，不要包含第二塊。
-NEXT_TOP_LEFT = (679,282)
+NEXT_TOP_LEFT = (665,275)
 NEXT_BOTTOM_RIGHT = (707, 307)
 
 ROWS, COLS = 20, 10
